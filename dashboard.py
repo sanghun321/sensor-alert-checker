@@ -48,12 +48,12 @@ def create_html_report(records, count, average, highest_time, highest_temperatur
   <title>스마트 공장 온도 관제판</title>
   <style>
     :root { color-scheme: light; font-family: "Segoe UI", "Malgun Gothic", sans-serif;
-      --blue: #2563eb; --navy: #15335d; --muted: #64748b; --line: #e2e8f0; --red: #dc2626; }
+      --blue: #0d9488; --navy: #115e59; --muted: #64748b; --line: #e2e8f0; --red: #dc2626; }
     * { box-sizing: border-box; }
-    body { margin: 0; background: #f2f6fc; color: #172b4d; }
+    body { margin: 0; background: #f0fdfa; color: #134e4a; }
     .shell { max-width: 1100px; margin: 0 auto; padding: 42px 24px 72px; }
-    .hero { background: linear-gradient(125deg, #173d80, #2563eb);
-      color: white; border-radius: 24px; padding: 38px 40px; box-shadow: 0 14px 35px #1e40af20; }
+    .hero { background: linear-gradient(125deg, #115e59, #0d9488);
+      color: white; border-radius: 24px; padding: 38px 40px; box-shadow: 0 14px 35px #0f766e20; }
     .eyebrow { font-weight: 700; letter-spacing: .12em; font-size: 12px; opacity: .8; }
     h1 { font-size: clamp(25px, 4vw, 36px); margin: 11px 0; }
     .hero p { margin-bottom: 0; opacity: .85; }
@@ -61,11 +61,11 @@ def create_html_report(records, count, average, highest_time, highest_temperatur
     .metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 16px; margin: 24px 0; }
     .metric, .panel { background: #fff; border: 1px solid var(--line);
-      border-radius: 18px; box-shadow: 0 5px 22px #253d6710; }
+      border-radius: 18px; box-shadow: 0 5px 22px #115e5910; }
     .metric { padding: 24px 20px; border-top: 4px solid var(--blue); }
     .metric.warning { border-top-color: var(--red); }
     .metric-label { color: var(--muted); font-size: 13px; font-weight: 650; }
-    .metric-value { font-size: clamp(23px, 3vw, 31px); font-weight: 800; margin: 13px 0 4px; }
+    .metric-value { font-size: clamp(29px, 3.6vw, 38px); font-weight: 900; margin: 13px 0 4px; }
     .metric-note { font-size: 12px; color: var(--muted); }
     .panel { margin-top: 24px; padding: 28px; }
     .panel-subtitle { margin: -12px 0 24px; font-size: 13px; color: var(--muted); }
@@ -76,21 +76,21 @@ def create_html_report(records, count, average, highest_time, highest_temperatur
     .chart-row { display: grid; grid-template-columns: 55px minmax(0, 1fr) 70px;
       gap: 15px; align-items: center; font-size: 13px; }
     .time-label { font-weight: 650; color: var(--navy); }
-    .bar-track { background: #eaf0f9; height: 20px; border-radius: 7px; overflow: hidden; }
-    .bar-fill { height: 100%; background: linear-gradient(90deg, #60a5fa, var(--blue));
+    .bar-track { background: #ccfbf1; height: 20px; border-radius: 7px; overflow: hidden; }
+    .bar-fill { height: 100%; background: linear-gradient(90deg, #5eead4, var(--blue));
       border-radius: 7px; }
     .bar-fill.alert { background: linear-gradient(90deg, #fb7185, var(--red)); }
     .value-label { font-weight: 750; text-align: right; }
     .table-wrap { overflow-x: auto; }
     table { width: 100%; border-collapse: collapse; text-align: left; }
-    th { background: #eef4ff; color: var(--navy); font-size: 13px; }
+    th { background: #ccfbf1; color: var(--navy); font-size: 13px; }
     th, td { padding: 15px 18px; border-bottom: 1px solid var(--line); }
     tr:last-child td { border-bottom: 0; }
     td { font-size: 14px; }
     .alert-tag, .normal-tag { display: inline-block; padding: 5px 10px; border-radius: 100px;
       font-size: 12px; font-weight: 700; }
     .alert-tag { background: #fee2e2; color: #b91c1c; }
-    .normal-tag { background: #dbeafe; color: #1d4ed8; }
+    .normal-tag { background: #ccfbf1; color: #0f766e; }
     .empty { color: var(--muted); text-align: center; padding: 18px; }
     footer { color: var(--muted); font-size: 12px; margin-top: 22px; text-align: center; }
     @media (max-width: 800px) { .metrics { grid-template-columns: repeat(2, 1fr); } }
