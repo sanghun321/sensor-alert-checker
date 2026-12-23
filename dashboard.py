@@ -25,6 +25,13 @@ def main():
     print(f"가장 높은 온도: {highest_temperature:.1f}도 ({highest_time})" if count else "가장 높은 온도: 기록 없음")
     print(f"기준값({THRESHOLD}도) 초과 횟수: {alerts}회")
 
+    print()
+    print("온도 상황판")
+    for time, temperature in sorted(records, key=lambda record: record[0]):
+        bar = "■" * max(0, int(temperature - 45))
+        warning = " 경보" if temperature > THRESHOLD else ""
+        print(f"{time} {temperature:.1f}도 {bar}{warning}")
+
 
 if __name__ == "__main__":
     main()
